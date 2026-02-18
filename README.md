@@ -1,2 +1,3 @@
 ##ToDo List 
 python project for *daily tasks*
+it is available for everyone to use this ToDo...
